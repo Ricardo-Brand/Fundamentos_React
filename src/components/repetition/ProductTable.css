@@ -1,0 +1,16 @@
+.ProductTable th {
+    background-color: #00e0fe;
+}
+
+.ProductTable table {
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+}
+
+.ProductTable .Par {
+    background-color: #ddd;
+}
+
+.ProductTable .Impar {
+    background-color: #bbb;
+}
