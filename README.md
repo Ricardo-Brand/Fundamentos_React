@@ -1,70 +1,120 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# ⚛️ Fundamentos React
 
-## Available Scripts
+Projeto desenvolvido para praticar e consolidar os conceitos básicos de React, explorando componentes, propriedades, estado, eventos e organização de estrutura de um app React.
 
-In the project directory, you can run:
+##
 
-### `npm start`
+## 📌 Sobre o Projeto
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Este repositório contém exercícios e experimentos desenvolvidos com o objetivo de aprender os fundamentos do React na prática. Ele não é um produto completo, mas sim uma coleção de exemplos e pequenas aplicações que demonstram como React funciona internamente e como manipular o fluxo de dados em componentes.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+##
 
-### `npm test`
+## 🧠 Tecnologias Utilizadas
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+⚛️ React
 
-### `npm run build`
+🟨 JavaScript (ES6+)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+📦 npm
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+🧩 Componentização
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+🎛️ Estado e props
 
-### `npm run eject`
+🧪 Eventos e manipulação de dados
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+##
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🚀 Funcionalidades
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+O projeto pode conter:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+✔ Componentes com props
 
-## Learn More
+✔ Uso de state para atualizar a interface
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+✔ Manipulação de eventos (ex: cliques, formulários)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+✔ Estrutura modular de componentes
 
-### Code Splitting
+✔ Renderização condicional e listas
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+O repositório agrupa diferentes exercícios para reforçar os principais conceitos.
 
-### Analyzing the Bundle Size
+##
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 📥 Como Executar
 
-### Making a Progressive Web App
+Pré-requisitos
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+✔ Node.js instalado
 
-### Advanced Configuration
+✔ npm ou yarn
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### Passos
 
-### Deployment
+**1 - Clone o repositório:**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```bash
+git clone https://github.com/Ricardo-Brand/Fundamentos_React.git
+```
 
-### `npm run build` fails to minify
+**2 - Entre na pasta:**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```bash
+cd Fundamentos_React
+```
+
+**3 - Baixe as dependências:**
+
+```bash
+npm install
+```
+
+**4 - Rode o projeto:**
+
+```bash
+npm start
+```
+
+O app será aberto automaticamente no navegador.
+
+##
+
+## 📁 Estrutura do Projeto
+
+```csharp
+Fundamentos_React/
+├── public/
+├── src/
+│   ├── components/      # Componentes React
+│   ├── App.js           # Componente principal
+│   └── index.js         # Ponto de entrada
+├── package.json
+└── README.md
+```
+
+##
+
+## 💡 O que Aprendi com este Projeto
+
+Este projeto ajudou a consolidar:
+
+✔ Como criar componentes funcionais
+
+✔ Uso de props para passar dados entre componentes
+
+✔ Gerenciamento de state com useState
+
+✔ Manipulação de eventos em React
+
+✔ Construção de interfaces reativas
+
+
+##
+
+## 📜 Licença
+
+Este projeto está sob a licença MIT.
