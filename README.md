@@ -58,7 +58,7 @@ Pré-requisitos
 **1 - Clone o repositório:**
 
 ```bash
-git clone https://github.com/Ricardo-Brand/Fundamentos_React.git
+git clone git@github.com:Ricardo-Brand/Fundamentos_React.git
 ```
 
 **2 - Entre na pasta:**
